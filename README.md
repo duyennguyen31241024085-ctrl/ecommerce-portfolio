@@ -1,6 +1,6 @@
 # Thuy Duyen | E-commerce Portfolio
 
-Interactive career portfolio, four academic case studies, a résumé, and two reproducible practice projects. Run `python3 -m http.server 8000` and open http://localhost:8000; the dashboard fetches `projects/sales-analytics/orders.json` over HTTP. [Open the live portfolio](https://duyennguyen31241024085-ctrl.github.io/ecommerce-portfolio/).
+Bilingual career portfolio, three academic case studies, a résumé, and two reproducible practice projects. Run `python3 -m http.server 8000` and open http://localhost:8000; the dashboard fetches `projects/sales-analytics/orders.json` over HTTP. [Open the live portfolio](https://duyennguyen31241024085-ctrl.github.io/ecommerce-portfolio/).
 
 
 ## Repository structure
@@ -12,7 +12,6 @@ Interactive career portfolio, four academic case studies, a résumé, and two re
 | [projects/say-hi/](projects/say-hi/) | Social commerce case study and campaign images |
 | [projects/yody/](projects/yody/) | Omnichannel retail strategy and ten original presentation slides |
 | [projects/washup/](projects/washup/) | Marketplace case study and demo screenshots |
-| [projects/cineshop/](projects/cineshop/) | Individual coursework overview and source repository link |
 | [projects/sales-analytics/](projects/sales-analytics/) | Synthetic order dataset, SQL and reproducible Python scripts |
 | [projects/marketplace-growth/](projects/marketplace-growth/) | Editable scenario model (simulated assumptions) |
 
@@ -23,7 +22,6 @@ Interactive career portfolio, four academic case studies, a résumé, and two re
 - Trái Cây Sấy Hi: E-commerce Management, group 4; Project Manager and Content & Creative Lead.
 - YODY: E-commerce Business Strategy, team strategy proposal.
 - WASHUP: E-commerce Application Development, group 6; Voucher & Promotion and Review, a laundry services marketplace.
-- CineShop: individual ASP.NET Core coursework.
 
 ## Project documentation
 AI-assisted practice assets prepared for Nguyen Phan Thuy Duyen. Review the code, reproduce outputs, and be able to explain calculations before claiming independent proficiency. The practice labs use synthetic data only. Trái Cây Sấy Hi and YODY case studies use aggregate figures from academic team reports; no raw customer records or complete private group reports are published; the YODY gallery contains ten selected slides approved for publication. WASHUP screenshots are demo evidence.
@@ -36,3 +34,5 @@ Run `python3 projects/marketplace-growth/marketplace-model.py`. Inputs are illus
 
 ## Suggested next steps
 Validate a real competitor sample by recording date, product, listing price, vouchers, reviews and channel; replace illustrative values with verified data. Import `projects/sales-analytics/orders.json` into Power BI or use the SQL output. Add your own observations and decision memo, not invented results.
+
+Vietnamese is the default entry point, with English at [en.html](en.html). SAY HI's [operations evidence](projects/say-hi/operations/) contains anonymized aggregate figures only.

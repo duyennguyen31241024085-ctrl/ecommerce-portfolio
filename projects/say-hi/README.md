@@ -7,3 +7,7 @@ The student team operated a dried-snack social commerce project, recording 56 or
 
 - [Campaign images](images/)
 - [Team fanpage](https://www.facebook.com/profile.php?id=61595553392610)
+
+## Operations evidence
+- [Aggregate order, finance, ads and WBS data (CSV)](operations/summary.csv)
+- [Source notes and definitions](operations/README.md)

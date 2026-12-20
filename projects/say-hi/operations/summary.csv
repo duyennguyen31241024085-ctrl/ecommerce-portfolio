@@ -1,0 +1,24 @@
+metric,scope,value,unit
+recorded_orders,all,56,orders
+paid_orders,all,56,orders
+delivered_orders,all,56,orders
+orders,Facebook,38,orders
+orders,TikTok,17,orders
+orders,Facebook Ads,1,orders
+revenue,Sprint 2,227000,VND
+revenue,Sprint 3,410000,VND
+revenue,Sprint 4,1164500,VND
+revenue,Sprint 5,494500,VND
+total_cost,Sprint 2,97122,VND
+total_cost,Sprint 3,333486,VND
+total_cost,Sprint 4,612275,VND
+total_cost,Sprint 5,286614,VND
+revenue,all,2296000,VND
+total_cost,all,1329497,VND
+profit_per_ledger,all,966503,VND
+average_revenue_per_order,all,41000,VND
+ads_spend,daily_tracking,54449,VND
+post_engagements,daily_tracking,51,engagements
+ads_orders,daily_tracking,1,orders
+ads_revenue,daily_tracking,40000,VND
+wbs_assigned_or_shared_items,Duyen,15,work_packages
