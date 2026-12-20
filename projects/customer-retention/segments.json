@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "source": "Brazilian E-Commerce Public Dataset by Olist",
+    "source_url": "https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce",
+    "mirror": "https://github.com/infobarbosa/dataset-olist",
+    "license": "CC BY-NC-SA 4.0",
+    "period_start": "2017-01-01",
+    "period_end": "2018-08-31",
+    "raw_row_counts": {
+      "orders": 99441,
+      "customers": 99441,
+      "items": 112650
+    }
+  },
+  "reference_date": "2018-09-01",
+  "recent_days": 90,
+  "total_customers": 93104,
+  "segments": [
+    {
+      "segment": "repeat_older",
+      "customers": 2186,
+      "orders": 4597,
+      "gmv_cents": 56338491,
+      "recency_days": 590755
+    },
+    {
+      "segment": "repeat_recent",
+      "customers": 603,
+      "orders": 1299,
+      "gmv_cents": 16197013,
+      "recency_days": 28718
+    },
+    {
+      "segment": "single_older",
+      "customers": 72845,
+      "orders": 72845,
+      "gmv_cents": 1005365223,
+      "recency_days": 20843600
+    },
+    {
+      "segment": "single_recent",
+      "customers": 17470,
+      "orders": 17470,
+      "gmv_cents": 240201986,
+      "recency_days": 811136
+    }
+  ]
+}

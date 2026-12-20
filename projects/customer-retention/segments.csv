@@ -1,0 +1,5 @@
+segment,customers,orders,gmv_cents,recency_days
+repeat_older,2186,4597,56338491,590755
+repeat_recent,603,1299,16197013,28718
+single_older,72845,72845,1005365223,20843600
+single_recent,17470,17470,240201986,811136
