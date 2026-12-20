@@ -25,3 +25,21 @@ details{margin-top:15px}summary{list-style:none;display:flex;justify-content:spa
 .hero-art.has-portrait .monogram{visibility:hidden}
 .hero-art.has-portrait .hero-art-top,.hero-art.has-portrait .hero-art-bottom{position:relative;z-index:2}
 @media(max-width:760px){.hero-art.has-portrait{min-height:420px}}
+
+/* Blush & white palette — restrained pink accents, neutral readable text. */
+:root{--paper:#fff;--surface:#fff;--ink:#27232a;--muted:#665e68;--line:#eddee5;--accent:#a03e68;--soft:#fdf0f5;--primary:#943d64;--on-primary:#fff;--shadow:0 15px 40px #8e3f6420;--chart:#c96b97}
+html[data-theme=dark]{--paper:#211c20;--surface:#2c252a;--ink:#f7eef0;--muted:#d0c2c7;--line:#51434a;--accent:#e8abc5;--soft:#3c2d35;--primary:#e5b0c6;--on-primary:#291720;--shadow:none;--chart:#d598b2}
+html:not([data-theme=dark]) body{background:linear-gradient(180deg,#fff 0,#fff 440px,#fff7fb 880px,#fff 1350px)}
+html:not([data-theme=dark]) header{background:#ffffffed;backdrop-filter:blur(16px)}
+html:not([data-theme=dark]) .hero-art:not(.has-portrait){background:radial-gradient(ellipse at 12% 15%,#fff 0,transparent 42%),radial-gradient(ellipse at 90% 90%,#eeb9d2 0,transparent 48%),linear-gradient(140deg,#fef4f8,#f7d8e7);color:#833555;border:1px solid #f2c9db;box-shadow:0 20px 70px #b84c7e20}
+html:not([data-theme=dark]) .hero-art:not(.has-portrait)::before,html:not([data-theme=dark]) .hero-art:not(.has-portrait)::after{border-color:#b66b8d60}
+html:not([data-theme=dark]) .hero-art:not(.has-portrait) .monogram{color:#a03e68}
+html:not([data-theme=dark]) .hero-art:not(.has-portrait) .monogram span{color:#d28eaf}
+html:not([data-theme=dark]) .hero-art:not(.has-portrait) .hero-art-bottom{border-color:#ba739340}
+html:not([data-theme=dark]) .recognition-strip{background:#fff4f9;border:1px solid #f1dce6;border-radius:12px;padding:22px 25px}
+html:not([data-theme=dark]) .project{border-color:#efdee6;box-shadow:0 12px 40px #7a395512}
+html:not([data-theme=dark]) .project:hover{box-shadow:0 20px 54px #8e3f6424}
+html:not([data-theme=dark]) #lab{background:linear-gradient(145deg,#fff2f8,#fff 80%);border:1px solid #f4dfe9;border-radius:18px;padding:42px;margin:40px 0 0}
+html:not([data-theme=dark]) .contact{background:linear-gradient(130deg,#fce5ef,#fff5fa);border-color:#f1cfdf}
+html:not([data-theme=dark]) .mark span{color:#f1b9d0}
+@media(max-width:760px){html:not([data-theme=dark]) .recognition-strip{padding:16px 12px}html:not([data-theme=dark]) #lab{padding:20px 12px;margin-top:28px}.hero-art{min-height:300px}}
