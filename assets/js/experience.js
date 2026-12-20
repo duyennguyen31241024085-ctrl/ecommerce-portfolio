@@ -12,3 +12,15 @@ portrait.alt='Nguyễn Phan Thùy Duyên';
 portrait.className='hero-portrait';
 portrait.addEventListener('load',()=>{if(portrait.naturalWidth>1&&portrait.naturalHeight>1){const art=document.querySelector('.hero-art');art.prepend(portrait);art.classList.add('has-portrait')}});
 portrait.src='assets/profile/profile.jpg';
+
+// Keep shared URLs clean without disrupting other query parameters or anchors.
+try{
+  const url=new URL(window.location.href);
+  let changed=false;
+  ['utm_source','source'].forEach(key=>{
+    if(/^(chatgpt(?:\.com)?|openai)$/i.test(url.searchParams.get(key)||'')){
+      url.searchParams.delete(key);changed=true;
+    }
+  });
+  if(changed)history.replaceState(history.state,'',url.pathname+url.search+url.hash);
+}catch{}
