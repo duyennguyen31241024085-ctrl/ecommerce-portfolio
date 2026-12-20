@@ -127,8 +127,8 @@ body.intro-open{overflow:hidden}.welcome-inner{max-width:1450px;margin:auto;min-
 .wash-links{display:flex;flex-wrap:wrap;gap:4px 14px}
 
 /* Self-hosted Vietnamese typography; no remote font dependency. */
-@font-face{font-family:Portfolio Inter;src:url('Inter-Regular.ttf') format('truetype');font-style:normal;font-weight:400 599;font-display:swap}
-@font-face{font-family:Portfolio Inter;src:url('Inter-Bold.ttf') format('truetype');font-style:normal;font-weight:600 900;font-display:swap}
+@font-face{font-family:Portfolio Inter;src:url('../fonts/Inter-Regular.ttf') format('truetype');font-style:normal;font-weight:400 599;font-display:swap}
+@font-face{font-family:Portfolio Inter;src:url('../fonts/Inter-Bold.ttf') format('truetype');font-style:normal;font-weight:600 900;font-display:swap}
 body,button,input,select{font-family:"Portfolio Inter",Arial,sans-serif}
 h1,h2,h3,h4,.identity h2,.hero-content h1,.welcome-copy h1,.proof strong,.fruit-stats b,.survey b,.brand-mark,.identity-mark,.journey-core span,.welcome-copy>p:first-child,.welcome-line,.signature-monogram,.paper-tab,.identity-motto,.cine-mock>span{font-family:"Portfolio Inter",Arial,sans-serif;letter-spacing:-.025em;line-height:1.22}
 h1,h2,.identity h2,.hero-content h1{font-weight:700}
