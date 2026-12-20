@@ -125,3 +125,46 @@ body.intro-open{overflow:hidden}.welcome-inner{max-width:1450px;margin:auto;min-
 .voucher-rules b{font-size:14px;color:var(--ink)}
 .voucher-rules small{font-size:10px;line-height:1.4;color:var(--muted)}
 .wash-links{display:flex;flex-wrap:wrap;gap:4px 14px}
+
+/* Self-hosted Vietnamese typography; no remote font dependency. */
+@font-face{font-family:Portfolio Inter;src:url('Inter-Regular.ttf') format('truetype');font-style:normal;font-weight:400 599;font-display:swap}
+@font-face{font-family:Portfolio Inter;src:url('Inter-Bold.ttf') format('truetype');font-style:normal;font-weight:600 900;font-display:swap}
+body,button,input,select{font-family:"Portfolio Inter",Arial,sans-serif}
+h1,h2,h3,h4,.identity h2,.hero-content h1,.welcome-copy h1,.proof strong,.fruit-stats b,.survey b,.brand-mark,.identity-mark,.journey-core span,.welcome-copy>p:first-child,.welcome-line,.signature-monogram,.paper-tab,.identity-motto,.cine-mock>span{font-family:"Portfolio Inter",Arial,sans-serif;letter-spacing:-.025em;line-height:1.22}
+h1,h2,.identity h2,.hero-content h1{font-weight:700}
+h1 em,h2 em{font-style:normal;font-weight:700}
+h2{font-size:clamp(30px,4.2vw,49px);margin-bottom:14px}
+p{line-height:1.65}
+.new-hero{grid-template-columns:minmax(220px,.7fr) minmax(0,2.5fr);gap:22px}
+.hero-content{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:20px}
+.hero-content h1{font-size:clamp(30px,3.4vw,48px);line-height:1.19;letter-spacing:-.035em;overflow-wrap:normal}
+.identity h2{font-size:clamp(27px,2.5vw,37px)}
+.identity-motto{font-size:14px;line-height:1.55}
+.welcome-copy h1{font-size:clamp(54px,9vw,116px);line-height:1.18;letter-spacing:-.04em}
+main:focus{outline:none}
+.project-grid{grid-template-columns:1fr;gap:24px}
+.featured-case{display:grid;grid-template-columns:minmax(240px,.8fr) minmax(0,1.6fr);border-radius:16px;overflow:hidden;align-items:start;gap:0}
+.featured-case .cover{height:clamp(270px,30vw,360px);border-radius:0 0 14px 0;min-width:0;align-self:start}
+.featured-case .project-info{padding:25px 28px;min-width:0}
+.featured-case .project-info h3{font-size:clamp(22px,2.4vw,30px);line-height:1.25}
+.case-points{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px;margin:22px 0}
+.case-point{border-top:1px solid var(--line);padding:12px 0 0;min-width:0}
+.case-point h4{margin:0 0 5px;font-size:13px;letter-spacing:0;color:var(--green);font-weight:700}
+.case-point p{font-size:14px;line-height:1.62;margin:0;color:#38463f}
+.featured-case details{margin-top:10px}
+.fruit-real .cover-main{flex:1;min-height:0}
+.fruit-real .fruit-photo{height:100%;min-width:0;overflow:hidden}
+.fruit-real .fruit-photo img{max-height:220px;object-fit:contain}
+.yody .cover-main{flex:1;flex-wrap:wrap;align-content:center;gap:18px}
+.yody-type{font-size:clamp(37px,4vw,58px);line-height:1.15}
+.yody-flow{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:700;line-height:1.4;margin-top:10px}
+.yody-flow span{font-size:12px!important;display:inline!important;margin:0!important}
+.yody-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0 18px}
+.yody-metrics div{background:var(--paper);padding:10px;border-radius:8px;border:1px solid var(--line);display:flex;flex-direction:column;gap:5px}
+.yody-metrics b{font-size:24px;color:var(--green);line-height:1.18}
+.yody-metrics small{font-size:11px;line-height:1.4}
+.additional-project{margin:28px 0 0;max-width:580px}.additional-project>h3{font-size:18px;margin:0 0 12px}.additional-project:has(.project[hidden]){display:none}
+.case-body p,.case-body li{font-size:14px;line-height:1.65}
+.case-body .small{font-size:12px}
+@media(max-width:900px){.new-hero{grid-template-columns:1fr}.featured-case{grid-template-columns:minmax(215px,.7fr) minmax(0,1.3fr)}.featured-case .project-info{padding:20px}.case-points{grid-template-columns:1fr}}
+@media(max-width:650px){.hero-content,.featured-case{grid-template-columns:1fr}.hero-content h1{font-size:clamp(32px,9vw,46px)}.featured-case .cover{height:280px;border-radius:0}.featured-case .project-info{padding:20px}.case-points{grid-template-columns:1fr;gap:14px}.yody-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.cover-meta,.cover-bottom{font-size:10px}.welcome-copy h1{font-size:clamp(54px,14vw,86px)}}
