@@ -35,4 +35,6 @@ Run `python3 projects/marketplace-growth/marketplace-model.py`. Inputs are illus
 ## Suggested next steps
 Validate a real competitor sample by recording date, product, listing price, vouchers, reviews and channel; replace illustrative values with verified data. Import `projects/sales-analytics/orders.json` into Power BI or use the SQL output. Add your own observations and decision memo, not invented results.
 
-Vietnamese is the default entry point, with English at [en.html](en.html). SAY HI's [operations evidence](projects/say-hi/operations/) contains anonymized aggregate figures only.
+English is the default entry point, with Vietnamese at [vi.html](vi.html). SAY HI's [operations evidence](projects/say-hi/operations/) contains anonymized aggregate figures only.
+
+To add a profile portrait, replace [assets/profile/profile.jpg](assets/profile/profile.jpg) with a portrait JPG. Both language pages will display it automatically; see [photo instructions](assets/profile/README.md).

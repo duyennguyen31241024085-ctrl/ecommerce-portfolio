@@ -5,3 +5,10 @@ const themeButton=document.getElementById('themeButton');
 function setTheme(theme){document.documentElement.dataset.theme=theme;themeButton.setAttribute('aria-pressed',theme==='dark');try{localStorage.setItem('portfolio-theme',theme)}catch{}}
 try{setTheme(localStorage.getItem('portfolio-theme')||'light')}catch{setTheme('light')}
 themeButton.addEventListener('click',()=>setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark'));
+
+// A tiny placeholder image keeps the fallback free of broken-image requests.
+const portrait=new Image();
+portrait.alt='Nguyễn Phan Thùy Duyên';
+portrait.className='hero-portrait';
+portrait.addEventListener('load',()=>{if(portrait.naturalWidth>1&&portrait.naturalHeight>1){const art=document.querySelector('.hero-art');art.prepend(portrait);art.classList.add('has-portrait')}});
+portrait.src='assets/profile/profile.jpg';

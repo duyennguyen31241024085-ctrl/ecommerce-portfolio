@@ -16,3 +16,12 @@ details{margin-top:15px}summary{list-style:none;display:flex;justify-content:spa
 @media(max-width:760px){html{scroll-padding-top:120px}nav,main,footer{padding-inline:18px}nav{height:auto;padding-block:12px;flex-wrap:wrap;gap:10px}.navlinks{order:3;width:100%;justify-content:space-between;gap:8px;font-size:12px}.hero{grid-template-columns:1fr;gap:26px;padding:37px 0 28px}.hero h1{font-size:clamp(48px,11vw,68px)}.hero-art{min-height:290px;padding:20px}.monogram{font-size:155px}.recognition-strip{gap:10px}.recognition-strip .metric{padding-right:7px}.recognition-strip .metric strong{font-size:20px}.metric span{font-size:11px}.section{padding:40px 0}.project-grid,.project.say,.split,.about-grid,.contact,.evidence-grid{grid-template-columns:1fr}.project.say{display:block}.say .project-visual{min-height:0;max-height:350px;padding:12px;aspect-ratio:1.3}.say .project-visual img{max-height:325px}.project-info,.lab-card,.profile-card{padding:18px}.case-points{grid-template-columns:1fr}.kpis{grid-template-columns:1fr 1fr}.contact{padding:24px;margin:30px 0}.gallery,.say .gallery{grid-template-columns:1fr 1fr}.data-kpis{gap:7px}.barrow{grid-template-columns:78px 1fr 85px}.project h3{font-size:30px}}
 @media(max-width:380px){.hero h1{font-size:43px}.recognition-strip{grid-template-columns:1fr;gap:9px}.recognition-strip .metric{border-right:0;border-bottom:1px solid var(--line);padding-bottom:9px}.data-kpis{grid-template-columns:1fr 1fr}.fields{grid-template-columns:1fr}.gallery,.say .gallery{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* Portrait slot: the monogram remains visible until a real profile.jpg is uploaded. */
+.hero-art.has-portrait {background:#4a2434;min-height:465px}
+.hero-art.has-portrait::before{display:none}
+.hero-art.has-portrait::after{inset:0;width:100%;height:100%;aspect-ratio:auto;transform:none;border:0;border-radius:0;opacity:1;z-index:1;background:linear-gradient(180deg,#281724aa 0%,transparent 29%,transparent 66%,#281724c4 100%);pointer-events:none}
+.hero-portrait{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 36%;z-index:0}
+.hero-art.has-portrait .monogram{visibility:hidden}
+.hero-art.has-portrait .hero-art-top,.hero-art.has-portrait .hero-art-bottom{position:relative;z-index:2}
+@media(max-width:760px){.hero-art.has-portrait{min-height:420px}}
